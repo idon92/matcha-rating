@@ -25,8 +25,11 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# local env files
+# environment / secrets
+.env
 .env*.local
+.env.production
+.env.staging
 
 # vercel
 .vercel
@@ -34,3 +37,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# sensitive files
+*.key
+*.cert
+*.p12
+*.pfx
+credentials.json
+service-account.json
+
+# project docs (internal only)
+roadmap.md
